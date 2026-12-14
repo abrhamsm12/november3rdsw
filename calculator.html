@@ -19,6 +19,9 @@
 <!-- Subtraction -->
 <button onclick="sub()">Subtract (-)</button>
 
+<!-- Multipllication -->
+<button onclick="multi()">multiply (*)</button>
+
 <h3>Result: <span id="res">0</span></h3>
 
 <script>
@@ -36,6 +39,14 @@ function sub() {
 
     document.getElementById("res").innerText = a - b;
 }
+
+function multi() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+
+    document.getElementById("res").innerText = a * b;
+}
+
 
 </script>
 
