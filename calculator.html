@@ -25,6 +25,9 @@
 <!-- Division -->
 <button onclick="div()">Division (/)</button>
 
+<!--Module-->
+<button onclick="modu()">modulo (/)</button>
+
 <h3>Result: <span id="res">0</span></h3>
 
 <script>
@@ -55,6 +58,12 @@ function div() {
     let b = Number(document.getElementById("num2").value);
 
     document.getElementById("res").innerText = (b === 0) ? "cannot divide by 0" : (a / b);
+	}
+    function modu() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+
+    document.getElementById("res").innerText = a % b ;
 	}
 
 </script>
