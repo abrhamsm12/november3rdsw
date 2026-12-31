@@ -28,6 +28,8 @@
 <!--Module-->
 <button onclick="modu()">modulo (/)</button>
 
+	<button onclick="square()">Square (x²)</button>
+
 <h3>Result: <span id="res">0</span></h3>
 
 <script>
@@ -65,6 +67,12 @@ function div() {
 
     document.getElementById("res").innerText = a % b ;
 	}
+
+
+	function square() {
+    let a = Number(document.getElementById("num1").value);
+    document.getElementById("res").innerText = a * a;
+}
 
 </script>
 
